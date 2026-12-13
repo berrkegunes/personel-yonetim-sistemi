@@ -1,0 +1,6 @@
+@personel_yonetim_api_HostAddress = http://localhost:5187
+
+GET {{personel_yonetim_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
